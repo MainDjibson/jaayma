@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Jaayma",
+    "slug": "jaayma",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "jaayma",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1B4332"
+    },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.dkrconsulting.jaayma" },
+    "android": {
+      "adaptiveIcon": { "foregroundImage": "./assets/images/icon.png", "backgroundColor": "#1B4332" },
+      "package": "com.dkrconsulting.jaayma"
+    },
+    "plugins": ["expo-router", "expo-font", "expo-localization"],
+    "experiments": { "typedRoutes": false }
+  }
+}

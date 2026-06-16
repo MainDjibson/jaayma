@@ -1,0 +1,145 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "empty": "No items",
+    "all": "All",
+    "logout": "Log out",
+    "yes": "Yes",
+    "no": "No",
+    "back": "Back"
+  },
+  "home": {
+    "title": "Welcome to JAAYMA",
+    "subtitle": "Buy and sell easily",
+    "categories": "Categories",
+    "products": "Products",
+    "noProducts": "No products available"
+  },
+  "auth": {
+    "login": "Log in",
+    "register": "Create account",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full name",
+    "phone": "Phone",
+    "role": "I am...",
+    "roleBuyer": "Buyer",
+    "roleSeller": "Seller",
+    "roleInfluencer": "Influencer",
+    "noAccount": "No account? Sign up",
+    "hasAccount": "Already have an account? Log in",
+    "invalidEmail": "Invalid email",
+    "shortPassword": "Password too short (6 min)"
+  },
+  "product": {
+    "addToCart": "Add to cart",
+    "stock": "Stock",
+    "outOfStock": "Out of stock",
+    "description": "Description",
+    "seller": "Seller",
+    "price": "Price",
+    "title": "Title",
+    "category": "Category",
+    "images": "Images",
+    "addImage": "Add image",
+    "myProducts": "My products",
+    "addProduct": "Add product",
+    "editProduct": "Edit product"
+  },
+  "cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "total": "Total",
+    "checkout": "Checkout",
+    "promoCode": "Promo code",
+    "promoPlaceholder": "Influencer code (optional)",
+    "paymentMethod": "Payment method",
+    "wave": "Wave",
+    "orangeMoney": "Orange Money",
+    "cash": "Cash on delivery",
+    "orderSuccess": "Order created!",
+    "deliveryCodeInfo": "Give this code to the deliverer upon receipt:"
+  },
+  "orders": {
+    "title": "Orders",
+    "myOrders": "My orders",
+    "status_pending": "Pending",
+    "status_confirmed": "Confirmed",
+    "status_delivering": "Delivering",
+    "status_delivered": "Delivered",
+    "status_cancelled": "Cancelled",
+    "status_disputed": "Disputed",
+    "deliveryCode": "Delivery code",
+    "quantity": "Quantity"
+  },
+  "delivery": {
+    "title": "Deliveries",
+    "myDeliveries": "My deliveries",
+    "pickup": "Pickup",
+    "dropoff": "Dropoff",
+    "enterCode": "Enter delivery code",
+    "confirmDelivery": "Confirm delivery",
+    "codeConfirmed": "Delivery confirmed!",
+    "status_assigned": "Assigned",
+    "status_in_progress": "In progress",
+    "status_delivered": "Delivered",
+    "status_failed": "Failed",
+    "assign": "Assign deliverer"
+  },
+  "wallet": {
+    "title": "My balance",
+    "balance": "Available balance",
+    "history": "History",
+    "noTransactions": "No transactions",
+    "type_sale_credit": "Sale",
+    "type_commission": "Commission",
+    "type_withdrawal": "Withdrawal",
+    "type_refund": "Refund"
+  },
+  "influencer": {
+    "dashboard": "Dashboard",
+    "myCode": "My promo code",
+    "usageCount": "Uses",
+    "catalog": "Catalog to share",
+    "share": "Share",
+    "earnings": "Earnings"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "sales": "Sales",
+    "revenue": "Revenue",
+    "orders": "Orders",
+    "products": "Products",
+    "users": "Users",
+    "deliveries": "Deliveries",
+    "disputes": "Disputes"
+  },
+  "admin": {
+    "users": "User management",
+    "config": "Settings",
+    "reports": "Financial reports",
+    "platformFee": "Platform fee (%)",
+    "influencerFee": "Influencer commission (%)",
+    "createUser": "Create user",
+    "deactivate": "Deactivate",
+    "activate": "Activate"
+  },
+  "profile": {
+    "title": "My profile",
+    "darkMode": "Dark mode",
+    "language": "Language",
+    "notifications": "Notifications"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "No notifications"
+  }
+}

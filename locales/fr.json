@@ -1,0 +1,145 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "retry": "Réessayer",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "search": "Rechercher",
+    "empty": "Aucun élément",
+    "all": "Tous",
+    "logout": "Déconnexion",
+    "yes": "Oui",
+    "no": "Non",
+    "back": "Retour"
+  },
+  "home": {
+    "title": "Bienvenue sur JAAYMA",
+    "subtitle": "Achetez et vendez facilement",
+    "categories": "Catégories",
+    "products": "Produits",
+    "noProducts": "Aucun produit disponible"
+  },
+  "auth": {
+    "login": "Connexion",
+    "register": "Créer un compte",
+    "email": "Email",
+    "password": "Mot de passe",
+    "fullName": "Nom complet",
+    "phone": "Téléphone",
+    "role": "Je suis...",
+    "roleBuyer": "Acheteur",
+    "roleSeller": "Vendeur",
+    "roleInfluencer": "Influenceur",
+    "noAccount": "Pas de compte ? Inscrivez-vous",
+    "hasAccount": "Déjà un compte ? Connectez-vous",
+    "invalidEmail": "Email invalide",
+    "shortPassword": "Mot de passe trop court (6 min)"
+  },
+  "product": {
+    "addToCart": "Ajouter au panier",
+    "stock": "Stock",
+    "outOfStock": "Rupture de stock",
+    "description": "Description",
+    "seller": "Vendeur",
+    "price": "Prix",
+    "title": "Titre",
+    "category": "Catégorie",
+    "images": "Images",
+    "addImage": "Ajouter une image",
+    "myProducts": "Mes produits",
+    "addProduct": "Ajouter un produit",
+    "editProduct": "Modifier le produit"
+  },
+  "cart": {
+    "title": "Panier",
+    "empty": "Votre panier est vide",
+    "total": "Total",
+    "checkout": "Commander",
+    "promoCode": "Code promo",
+    "promoPlaceholder": "Code influenceur (optionnel)",
+    "paymentMethod": "Mode de paiement",
+    "wave": "Wave",
+    "orangeMoney": "Orange Money",
+    "cash": "Paiement à la livraison",
+    "orderSuccess": "Commande créée !",
+    "deliveryCodeInfo": "Donnez ce code au livreur à la réception :"
+  },
+  "orders": {
+    "title": "Commandes",
+    "myOrders": "Mes commandes",
+    "status_pending": "En attente",
+    "status_confirmed": "Confirmée",
+    "status_delivering": "En livraison",
+    "status_delivered": "Livrée",
+    "status_cancelled": "Annulée",
+    "status_disputed": "Litige",
+    "deliveryCode": "Code de livraison",
+    "quantity": "Quantité"
+  },
+  "delivery": {
+    "title": "Livraisons",
+    "myDeliveries": "Mes courses",
+    "pickup": "Récupération",
+    "dropoff": "Livraison",
+    "enterCode": "Saisir le code de livraison",
+    "confirmDelivery": "Confirmer la livraison",
+    "codeConfirmed": "Livraison confirmée !",
+    "status_assigned": "Assignée",
+    "status_in_progress": "En cours",
+    "status_delivered": "Livrée",
+    "status_failed": "Échouée",
+    "assign": "Assigner un livreur"
+  },
+  "wallet": {
+    "title": "Mon solde",
+    "balance": "Solde disponible",
+    "history": "Historique",
+    "noTransactions": "Aucune transaction",
+    "type_sale_credit": "Vente",
+    "type_commission": "Commission",
+    "type_withdrawal": "Retrait",
+    "type_refund": "Remboursement"
+  },
+  "influencer": {
+    "dashboard": "Tableau de bord",
+    "myCode": "Mon code promo",
+    "usageCount": "Utilisations",
+    "catalog": "Catalogue à partager",
+    "share": "Partager",
+    "earnings": "Gains"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "sales": "Ventes",
+    "revenue": "Revenus",
+    "orders": "Commandes",
+    "products": "Produits",
+    "users": "Utilisateurs",
+    "deliveries": "Livraisons",
+    "disputes": "Litiges"
+  },
+  "admin": {
+    "users": "Gestion utilisateurs",
+    "config": "Configuration",
+    "reports": "Rapports financiers",
+    "platformFee": "Frais plateforme (%)",
+    "influencerFee": "Commission influenceur (%)",
+    "createUser": "Créer un utilisateur",
+    "deactivate": "Désactiver",
+    "activate": "Activer"
+  },
+  "profile": {
+    "title": "Mon profil",
+    "darkMode": "Mode sombre",
+    "language": "Langue",
+    "notifications": "Notifications"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "Aucune notification"
+  }
+}
